@@ -1,12 +1,5 @@
 # Latent Atlas
 
-<!-- product-intro-video -->
-<a href="https://github.com/awdemos/latent-atlas/releases/download/intro-video/awdemos-latent-atlas-intro.mp4?v=3"><img src="https://github.com/awdemos/latent-atlas/releases/download/intro-video/awdemos-latent-atlas-preview.gif?v=3" alt="Latent Atlas intro video preview (click for full video with sound)" width="100%"></a>
-
-<p align="center"><a href="https://github.com/awdemos/latent-atlas/releases/download/intro-video/awdemos-latent-atlas-intro.mp4?v=3">Watch or download the intro video with sound (MP4)</a> | <a href="https://github.com/awdemos/latent-atlas/releases/download/intro-video/awdemos-latent-atlas-poster.jpg?v=3">Poster image</a></p>
-<!-- /product-intro-video -->
-
-
 Latent Atlas is a Rust command line tool that asks a language model yes/no questions about entities across many years, then scores and plots the answers. The output is a probability field over entity by year, which shows where the model thinks an interval starts and ends, and how far those edges are from the truth.
 
 The starting point is the "land or water?" experiment described by Andrej Karpathy ([post](https://x.com/karpathy/status/2105909609487872075)): ask a model "Land." or "Water." at thousands of coordinates, plot the token probabilities, and coastlines appear even though the model was never shown a map. Latent Atlas applies the same idea to time instead of geography.
